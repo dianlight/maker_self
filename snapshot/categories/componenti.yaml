@@ -8,7 +8,7 @@
   note: 'Riclassificato da motors-hardware a componenti: non è un motore ma un componente/generatore
     di nebbia. Datasheet riferito a manuale Fog Blaster; verificare compatibilità.'
   datasheet_url: https://www.smoke-defender.com/it/come-funziona-generatore-nebbia-antifurto/
-  datasheet_last_check: '2026-11-20'
+  datasheet_last_check: '2026-12-05'
   posizione: Component Barrel
   foto_drive_id: ''
   foto_url: https://www.smoke-defender.com/images/come-funziona-nebbiogeno-italia-cover.jpg
