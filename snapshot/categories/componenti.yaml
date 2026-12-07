@@ -272,7 +272,7 @@
     indica tastiera Bluetooth sealed IP68. Categoria generica 'componenti' perché
     non esiste categoria specifica per tastiere.
   datasheet_url: https://www.sprintek.com/documents/datasheets/DS0002%20SK5100%20Datasheet.pdf
-  datasheet_last_check: '2026-11-21'
+  datasheet_last_check: '2026-12-06'
   posizione: A Box
   foto_drive_id: ''
   foto_url: https://www.daskeyboard.com/images/open-graph-daskeyboard-4-professional.jpg
@@ -315,7 +315,7 @@
     Encoder'' sostituito con A102H dalla nota/datasheet. Nessuna foto: verificare
     package e pinout sul datasheet.'
   datasheet_url: https://www.heidenhain.us/wp-content/uploads/2018/03/349529-2H_Rotary_Encoders_en.pdf
-  datasheet_last_check: '2026-11-21'
+  datasheet_last_check: '2026-12-06'
   posizione: A Box
   foto_drive_id: ''
   foto_url: https://www.sparkfun.com/media/catalog/product/cache/6b78ac9ed927a3c2db42a3c84dab4ce5/0/9/09117-03-L.jpg
@@ -342,7 +342,7 @@
   datasheet_last_check: '2026-12-02'
   posizione: Component Barrel
   foto_drive_id: ''
-  foto_url: https://ss-pics.s3.eu-west-1.amazonaws.com/files/2180504/page-34.png?1787035793
+  foto_url: https://bannerengineering-h.assetsadobe.com/is/image//content/dam/banner-engineering/3d-renders/application-notes/error-proofing/k50-pro-touch-binpick.psd?wid=1200&hei=630&fit=crop&qlt=60&fmt=png
   ai_proposta: '{"codice": "Pulsanti Colorati", "categoria": "componenti", "descrizione":
     "Nessuna foto disponibile; dalla riga inventario: pulsanti multicolori, quantità
     10, posizione Component Barrel. Tipo componente: pulsanti/pushbutton. Package
@@ -408,7 +408,7 @@
     indica Accuenergy Acuvim-3 power quality meter. Riclassificato come sensore/misuratore
     di qualità energia.
   datasheet_url: https://www.farnell.com/datasheets/2171929.pdf
-  datasheet_last_check: '2026-11-20'
+  datasheet_last_check: '2026-12-06'
   posizione: IC Box
   foto_drive_id: 1saVV7QyWztnoua-Iz2uuU10Ue-LdmErG
   foto_url: https://drive.google.com/open?id=1saVV7QyWztnoua-Iz2uuU10Ue-LdmErG, https://drive.google.com/open?id=1WnwKk78iNLAgyzX12t6iewfN79_jx132
@@ -433,7 +433,7 @@
   note: Componente piezo con wire da 15 mm; possibile utilizzo come buzzer/sensore.
     Etichetta riporta anche codici 6970273694769 e 787157151343; produttore cinese.
   datasheet_url: https://dc-piezo.com/static/upload/file/20250320/1742441333643609.pdf
-  datasheet_last_check: '2026-11-20'
+  datasheet_last_check: '2026-12-06'
   posizione: Component Barrel
   foto_drive_id: ''
   foto_url: https://piezo.com/cdn/shop/t/8/assets/o-home.png?v=83126886695790078201706709329

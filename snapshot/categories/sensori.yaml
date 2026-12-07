@@ -1492,7 +1492,7 @@
   note: 'Riclassificato da riga inventario: codice originale ''Digital Joystic'' corretto
     in KY-023; categoria originale ''componenti'' aggiornata a sensori.'
   datasheet_url: https://arduinomodules.info/ky-023-joystick-dual-axis-module/
-  datasheet_last_check: '2026-11-21'
+  datasheet_last_check: '2026-12-06'
   posizione: Component Barrel
   foto_drive_id: ''
   foto_url: https://arduinomodules.info/wp-content/uploads/KY-023_dual_axis_joystick_module_arduino.jpg
@@ -1542,7 +1542,7 @@
     originale riporta ''Eaterproof'' invece di Waterproof e ''100cm stainless steel
     1m cable''. Corretto e integrato con dettagli visibili in foto.'
   datasheet_url: https://protosupplies.com/product/ds18b20-waterproof/
-  datasheet_last_check: '2026-11-20'
+  datasheet_last_check: '2026-12-06'
   posizione: Sensor Barrel
   foto_drive_id: ''
   foto_url: https://protosupplies.com/wp-content/uploads/2017/12/DS18B20-Waterproof-Digital-Temp-Sensor-1.jpg
@@ -1573,7 +1573,7 @@
     MAX31865 è specifico per PT100/PT1000. Possibile codice prodotto TS1229P-MAX31865.
     Busta antistatica con barcode e numeri parzialmente leggibili.
   datasheet_url: https://www.pickadogbreed.com/best/singles
-  datasheet_last_check: '2026-11-20'
+  datasheet_last_check: '2026-12-06'
   posizione: Sensor Barrel
   foto_drive_id: ''
   foto_url: https://electropeak.com/media/catalog/product/cache/fd3007d55266f7276c10ebf7f3da2215/s/e/sen-10-062-new-1.jpg
@@ -1601,7 +1601,7 @@
   note: Riclassificato senza foto; ipotesi basata sul codice HW-613. Verificare presenza
     di LM393 e fotodiodo/ricevitore IR.
   datasheet_url: https://www.amazon.com/clp/B0924TF3HD
-  datasheet_last_check: '2026-11-21'
+  datasheet_last_check: '2026-12-06'
   posizione: Last Drawer
   foto_drive_id: ''
   foto_url: https://m.media-amazon.com/images/I/71cCwCODtpL.jpg
