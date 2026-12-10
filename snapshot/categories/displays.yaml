@@ -189,13 +189,13 @@
   datasheet_last_check: '2026-11-27'
   posizione: Display Barrel
   foto_drive_id: ''
-  foto_url: https://s.yimg.com/lo/mysterio/api/da5a4d3f5f3340895a2169910607ff4d44e623363bc04c92ace554099b354405/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus.finance.gurufocus%2F1072879494a086758f4a32920c8e430a
+  foto_url: ''
   ai_proposta: '{"categoria": "displays", "codice": "SSD1306", "descrizione": "OLED
     Display 0.96\", modulo 128x64, 4 pin, colore blu; quantita 3", "interfaccia":
     "I2C", "quantita": 3, "posizione": "Display Barrel", "datasheet_url": "https://s20f2fdae3465e2c6.jimcontent.com/download/version/1675361647/module/14737241229/name/OLED%204%20Pin%20128x64%20Display%20module%200.96%20inch%20blue%20color.pdf",
     "note": "Riclassificato da riga inventario; codice controller corretto da SSD130?
     a SSD1306."}'
-  ai_stato: confermato
+  ai_stato: retry
   updated_at: ''
 - id: displays-1602-i2c-108
   categoria: displays
