@@ -682,7 +682,7 @@
   datasheet_last_check: '2026-12-12'
   posizione: V Resistor Box
   foto_drive_id: ''
-  foto_url: ''
+  foto_url: https://protosupplies.com/wp-content/uploads/2017/11/Resistor-470K-Ohm-5.jpg
   ai_proposta: '{"codice": "470k", "categoria": "resistors", "descrizione": "Resistore
     through-hole 470k (470 kΩ), package assiale; quantità 20. Nessuna foto disponibile.",
     "interfaccia": "through-hole", "quantita": 20, "posizione": "V Resistor Box",
@@ -700,7 +700,7 @@
   datasheet_last_check: '2026-12-12'
   posizione: V Resistor Box
   foto_drive_id: ''
-  foto_url: ''
+  foto_url: https://elexbot.in/wp-content/uploads/2026/08/elexbot-logo-new-224x63.png
   ai_proposta: '{"codice": "680k", "categoria": "resistors", "descrizione": "Resistore
     through-hole 680 kΩ, package assiale, quantità 20", "interfaccia": "through-hole",
     "quantita": 20, "posizione": "V Resistor Box", "datasheet_url": "", "note": "Bulk
