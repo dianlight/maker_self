@@ -34,7 +34,7 @@
   datasheet_last_check: '2026-12-12'
   posizione: B Box
   foto_drive_id: ''
-  foto_url: https://www.nextion.in/wp-content/uploads/2020/12/f2aa6b33-22e4-433c-ac20-25b32d440730.png
+  foto_url: https://cdn.nextion.tech/wp-content/uploads/2021/07/nextion_basic_2.4.jpg
   ai_proposta: '{"codice": "NX3224T024", "categoria": "displays", "descrizione": "Modulo
     display HMI Nextion TFT touch da 2.4 pollici, probabile serie NX3224T024; 1 pezzo
     visibile da riga inventario; package modulo PCB con connettore seriale; nessuna
@@ -189,7 +189,7 @@
   datasheet_last_check: '2026-12-12'
   posizione: Display Barrel
   foto_drive_id: ''
-  foto_url: ''
+  foto_url: https://europe1.discourse-cdn.com/arduino/optimized/4X/0/4/1/041f2c7719ba09399cafdf92ce29caad7f0c2503_2_500x437.png
   ai_proposta: '{"categoria": "displays", "codice": "SSD1306", "descrizione": "OLED
     Display 0.96\", modulo 128x64, 4 pin, colore blu; quantita 3", "interfaccia":
     "I2C", "quantita": 3, "posizione": "Display Barrel", "datasheet_url": "https://s20f2fdae3465e2c6.jimcontent.com/download/version/1675361647/module/14737241229/name/OLED%204%20Pin%20128x64%20Display%20module%200.96%20inch%20blue%20color.pdf",
