@@ -393,7 +393,7 @@
   note: Riclassificato dalla riga inventario; categoria corretta in comunication.
     STX882 risulta un trasmettitore RF ASK 433MHz. Nessuna foto disponibile.
   datasheet_url: https://www.handsontec.com/dataspecs/module/433MHz-RF-Mod-2.pdf
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-24'
   posizione: Io Barrel
   foto_drive_id: ''
   foto_url: https://c1.neweggimages.com/ProductImageCompressAll1280/C5UED26042513FNE806.jpg
@@ -414,7 +414,7 @@
   note: Riclassificato come componente di comunicazione Ethernet; codice W5500 confermato
     dai campi.
   datasheet_url: https://cdn.sparkfun.com/datasheets/Dev/Arduino/Shields/W5500_datasheet_v1.0.2_1.pdf
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-24'
   posizione: Io Barrel
   foto_drive_id: ''
   foto_url: https://lectronz-images.b-cdn.net/lectronz/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTY0MTUsInB1ciI6ImJsb2JfaWQifX0=--3466abd8dc95d26d8f52e8e74b3a0ab4988de044/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGVnIiwicmVzaXplX3RvX2xpbWl0IjpbNjQwLG51bGxdLCJzYXZlciI6eyJzYXZlciI6ImpwZWciLCJRIjo5MCwic3RyaXAiOnRydWV9fSwicHVyIjoidmFyaWF0aW9uIn19--746e2d4375972e82a11ea47d1ec12203cd2c035e/DSC_0025.jpeg
@@ -436,7 +436,7 @@
     probabilmente coppia trasmettitore/ricevitore con antenna. Verificare se quantità
     3 indica kit completi o pezzi singoli.
   datasheet_url: https://michiel.vanderwulp.be/domotica/Modules/RF-433Mhz-transmitter-receiver/
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-24'
   posizione: Io Barrel
   foto_drive_id: ''
   foto_url: https://www.lyonscomputer.com.au/Electronic-Modules/WL101-341-443Mhz-Modules/images/433Mhz-Modules-01.jpg
@@ -459,7 +459,7 @@
   note: Riclassificato da riga inventario; nessuna foto. Categoria corretta in comunication.
     Codice WLC-TX1 mantenuto; modello TX1. Interfaccia ipotizzata.
   datasheet_url: https://www.scribd.com/document/1033295124/TX1
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-24'
   posizione: Io Barrel
   foto_drive_id: ''
   foto_url: https://circuitdigest.com/sites/default/files/projectimage/433MHz-ASK-RF-Link-Uses.jpg
@@ -482,7 +482,7 @@
     interpretato come ''transceiver''. URL fornito è un''immagine eBay, non un datasheet
     tecnico ufficiale. Posizione ''Io Barrel'' da verificare (forse ''I/O Barrel'').'
   datasheet_url: https://i.ebayimg.com/images/g/4g4AAOSwurZZEa-S/s-l1600.jpg
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-24'
   posizione: Io Barrel
   foto_drive_id: ''
   foto_url: https://ae-pic-a1.aliexpress-media.com/kf/Sa411be5d34af44c4b453e41834132e41w.jpg_480x480q75.jpg
@@ -505,7 +505,7 @@
   interfaccia: UART
   note: Nessuna foto disponibile; riclassificato dalla riga inventario.
   datasheet_url: https://content.u-blox.com/sites/default/files/products/documents/NEO-6_DataSheet_%28GPS.G6-HW-09005%29.pdf
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-24'
   posizione: Io Barrel
   foto_drive_id: ''
   foto_url: https://content.u-blox.com/sites/default/files/products/NEO-6series.png
@@ -524,7 +524,7 @@
   note: Riclassificato dalla riga inventario; categoria 'comunication' adatta a moduli
     RF. Verificare se quantità 5 indica 5 kit Rx+Tx oppure 5 pezzi singoli.
   datasheet_url: https://wiki.seeedstudio.com/RF-Transmitter-and-Receiver-Link-Kit-315MHz-433MHz/
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-24'
   posizione: Io Barrel
   foto_drive_id: ''
   foto_url: https://www.indianhobbycenter.com/cdn/shop/files/RF-315Mhz-module-for-arduino-raspberrypi-1000x750.jpg?v=1718969983
@@ -549,7 +549,7 @@
     corretto da RBX6 a RXB6; descrizione ampliata. Nessuna foto disponibile; dati
     basati solo sulla riga inventario.'
   datasheet_url: https://www.scribd.com/document/493735409/RXB6EN
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-24'
   posizione: Io Barrel
   foto_drive_id: ''
   foto_url: https://done.land/assets/img/rx_rxb6_side_t.png
