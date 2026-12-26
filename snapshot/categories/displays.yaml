@@ -123,7 +123,7 @@
   note: Riclassificato dalla riga inventario; nessuna foto disponibile. Categoria
     confermata come displays. Codice inventariale mantenuto.
   datasheet_url: https://www.waveshare.com/wiki/1.5inch_RGB_OLED_Module?srsltid=AU7gw4WwdjijC5U-mDGhtptRisDK9YnZz5wh3vT2rY4ZKR_-mEPqPsWH
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-25'
   posizione: Display Barrel
   foto_drive_id: ''
   foto_url: https://github.githubassets.com/assets/platform-4ce65ae0bf273ce2.png
@@ -144,7 +144,7 @@
   note: Riclassificato come display OLED I2C basato su driver SSD1306; codice ipotizzato
     SSD1306 dal datasheet.
   datasheet_url: https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-25'
   posizione: ''
   foto_drive_id: ''
   foto_url: https://www.lcdwiki.com/images/thumb/4/45/0.91-OLED-main.jpg/400px-0.91-OLED-main.jpg
@@ -165,7 +165,7 @@
   note: Riclassificato dalla riga inventario senza foto. Categoria confermata displays.
     Codice e datasheet mantenuti; interfaccia SPI ipotizzata dal MAX7219.
   datasheet_url: https://components101.com/sites/default/files/component_datasheet/max7219-8x8-led-matrix-module-datasheet.pdf
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-25'
   posizione: Display Barrel
   foto_drive_id: ''
   foto_url: https://cdn.shopify.com/s/files/1/0438/4735/2471/files/A000005_03.front.jpg?v=1777476619
@@ -186,7 +186,7 @@
   note: Riclassificato da riga inventario; codice controller corretto da SSD130? a
     SSD1306.
   datasheet_url: https://s20f2fdae3465e2c6.jimcontent.com/download/version/1675361647/module/14737241229/name/OLED%204%20Pin%20128x64%20Display%20module%200.96%20inch%20blue%20color.pdf
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-25'
   posizione: Display Barrel
   foto_drive_id: ''
   foto_url: https://europe1.discourse-cdn.com/arduino/optimized/4X/0/4/1/041f2c7719ba09399cafdf92ce29caad7f0c2503_2_500x437.png
@@ -206,7 +206,7 @@
   note: Nessuna foto disponibile; riclassificato dalla riga inventario. Codice ipotizzato
     come LCD1602-I2C partendo da 1602 + I2C.
   datasheet_url: https://files.waveshare.com/upload/4/4d/LCD1602_I2C_Module.pdf
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-25'
   posizione: Display Barrel
   foto_drive_id: ''
   foto_url: https://www.waveshare.com/w/upload/5/5c/RPI_open_i2c.png

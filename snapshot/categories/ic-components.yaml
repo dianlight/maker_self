@@ -7,7 +7,7 @@
   note: Riclassificato da ic-components a led in base al codice 5730 e alla descrizione
     LED colorati SMD. Nessuna foto disponibile.
   datasheet_url: https://www.sunrom.com/download/716.pdf
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-25'
   posizione: SMD Box
   foto_drive_id: ''
   foto_url: https://image.chukouplus.com/upload/C_1267/file/20260915/8ecd9b792a00c9e640eadc62c89c7260.png
@@ -28,7 +28,7 @@
   note: 'Codice originale RC45558 corretto in RC4558. Categoria ic-components confermata.
     Nessuna foto disponibile: package non deducibile dalla riga.'
   datasheet_url: https://www.ti.com/lit/ds/symlink/rc4558.pdf?ts=1727829970381&ref_url=https%253A%252F%252Fwww.google.com%252F
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-25'
   posizione: IC Barrel
   foto_drive_id: ''
   foto_url: https://www.amplifiedparts.com/sites/default/files/styles/opengraph/public/uc_products/p-qrc4558_1.png?itok=bTMfLOCV
@@ -48,7 +48,7 @@
   interfaccia: SMD I2C
   note: 1.8V - 5.5V
   datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/doc0336.pdf
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-25'
   posizione: SMD Box
   foto_drive_id: ''
   foto_url: https://componentstree.com/wp-content/uploads/2021/09/mc33151-high-speed-dual-mosfet-driver-ic-dip-8-package-800x800-1.jpg
@@ -67,7 +67,7 @@
   interfaccia: QUAD SPI
   note: 3V
   datasheet_url: https://www.pjrc.com/store/w25q64fv.pdf
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-25'
   posizione: SMD Box
   foto_drive_id: ''
   foto_url: https://cdn11.bigcommerce.com/s-e7ighpotvb/products/205/images/2470/BO-10134_003__25632.1760172395.386.513.jpg?c=1
@@ -87,7 +87,7 @@
   interfaccia: DIP-14
   note: Riclassificato dalla riga inventario; nessuna foto disponibile.
   datasheet_url: https://docs.rs-online.com/8629/0900766b81324aac.pdf
-  datasheet_last_check: '2026-12-12'
+  datasheet_last_check: '2026-12-25'
   posizione: Blu IC Box
   foto_drive_id: ''
   foto_url: https://rajivelectronics.com/images/get_image/SUNELTIwMC5qcGc
