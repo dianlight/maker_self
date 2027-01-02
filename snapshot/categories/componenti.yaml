@@ -272,7 +272,7 @@
     indica tastiera Bluetooth sealed IP68. Categoria generica 'componenti' perché
     non esiste categoria specifica per tastiere.
   datasheet_url: https://www.sprintek.com/documents/datasheets/DS0002%20SK5100%20Datasheet.pdf
-  datasheet_last_check: '2026-12-19'
+  datasheet_last_check: '2027-01-01'
   posizione: A Box
   foto_drive_id: ''
   foto_url: https://www.daskeyboard.com/images/open-graph-daskeyboard-4-professional.jpg
@@ -315,7 +315,7 @@
     Encoder'' sostituito con A102H dalla nota/datasheet. Nessuna foto: verificare
     package e pinout sul datasheet.'
   datasheet_url: https://www.heidenhain.us/wp-content/uploads/2018/03/349529-2H_Rotary_Encoders_en.pdf
-  datasheet_last_check: '2026-12-19'
+  datasheet_last_check: '2027-01-01'
   posizione: A Box
   foto_drive_id: ''
   foto_url: https://www.sparkfun.com/media/catalog/product/cache/6b78ac9ed927a3c2db42a3c84dab4ce5/0/9/09117-03-L.jpg
